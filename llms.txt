@@ -1,0 +1,31 @@
+# Cafe Loyalty Card
+
+> Cafe Loyalty Card is a free, open-source digital stamp card for cafes and coffee shops that lets staff add a stamp for each visit by the customer's phone number, gives a free item after a set number of stamps and shows the owner who the regulars are. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+- [Live demo](https://asimcreative.github.io/cafe-loyalty-card/)
+- [Counter](https://asimcreative.github.io/cafe-loyalty-card/demo/#/counter): Staff type the customer's phone number on a large number pad, add a stamp for the visit, give the free item and add new customers.
+- [Customer card](https://asimcreative.github.io/cafe-loyalty-card/demo/#/card?phone=0300-0000001): The stamp card a customer opens on their phone: stamps so far, visits left to a free item and their visit history.
+- [Customers](https://asimcreative.github.io/cafe-loyalty-card/demo/#/customers): Every card with search, filters for free items ready, regulars, new and not seen lately, editing and a CSV download.
+- [Regulars report](https://asimcreative.github.io/cafe-loyalty-card/demo/#/report): Visits, customers who came back, free items given, busy hours, top regulars and regulars who stopped coming, for 7, 30 or 90 days.
+- [Settings](https://asimcreative.github.io/cafe-loyalty-card/demo/#/settings): The cafe name, how many stamps earn a free item, the free item and its price, the currency and the waiting time between stamps.
+- [Demo video](https://asimcreative.github.io/cafe-loyalty-card/docs/demo.mp4)
+- [Source code](https://github.com/asimcreative/cafe-loyalty-card)
+
+## Features
+
+- Stamp by phone number: Staff type the number on a large pad or search by name; the card opens as soon as the number matches.
+- Free item after N stamps: Choose how many stamps earn a free item; the card shows when it is ready and staff give it with one tap.
+- One stamp per visit: If a card was stamped a short time ago, staff see a warning before they add another one.
+- Join in seconds: A new number opens a short form at the counter with the first stamp already ticked.
+- Customer card on the phone: Customers open their card by phone number and see stamps, visits left, free items and visit history.
+- Undo mistakes: Every stamp and free item can be undone from the message that appears, or removed later from the card.
+- Customer list: Search, filter by free item ready, regulars, one visit away, new or not seen lately, edit details and download a CSV.
+- Regulars report: Visits per day or week, busy hours, how often people came, top regulars and regulars who stopped coming.
+- Spend notes: Staff can type the bill when they stamp, so the owner sees what regulars spend; it is optional.
+- Stamp sound: The counter plays a short sound for a stamp and a chime when a card is full, once sound is turned on.
+- Your own rules: Set the cafe name, stamps needed, the free item, its menu price, the currency and when someone counts as a regular.
+- Live sync: Screens open in the same browser update each other within a second, with no server.
+
+## Limits
+
+This is a demo with no server, so data lives in one browser and the counter tablet and a customer's phone do not share stamps with each other. A real setup needs a small server and database for that. There are no staff accounts, so anyone with the link can open the staff screens, and anyone who knows a phone number can open that card. It does not send SMS or WhatsApp messages, does not connect to a till or point of sale, and does not take payments. The spend figures are only the bill amounts staff choose to type in.

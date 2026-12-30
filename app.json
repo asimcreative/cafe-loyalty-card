@@ -1,0 +1,51 @@
+{
+  "name": "cafe-loyalty-card",
+  "title": "Cafe Loyalty Card",
+  "headline": "digital stamp card and loyalty program for cafes, coffee shops and tea shops, with stamps by phone number and a regulars report",
+  "description": "Digital stamp card for cafes: stamp by phone, free items, regulars",
+  "intro": "Cafe Loyalty Card is a free, open-source digital stamp card for cafes and coffee shops that lets staff add a stamp for each visit by the customer's phone number, gives a free item after a set number of stamps and shows the owner who the regulars are. It runs in the browser with sample data, so you can try every screen without creating an account.",
+  "audience": "It is for cafe, coffee shop, tea shop and bakery owners who want to move from paper punch cards to a stamp card kept against the phone number, and see how it would work at their counter before they spend money on it. Owners get the full picture: the counter screen staff use all day, the card a customer opens on their phone and a report of regulars and people who stopped coming. Developers get small, readable plain JavaScript they can take apart and build on.",
+  "accent": "#5b3a29",
+  "topics": ["loyalty-program", "loyalty-card", "stamp-card", "punch-card", "rewards-program", "customer-loyalty", "cafe", "coffee-shop", "restaurant", "customer-retention", "crm", "open-source", "javascript", "demo", "small-business", "pakistan", "localstorage", "no-build"],
+  "screens": [
+    { "name": "Counter", "path": "demo/#/counter", "text": "Staff type the customer's phone number on a large number pad, add a stamp for the visit, give the free item and add new customers.", "shot": "2-counter.png" },
+    { "name": "Customer card", "path": "demo/#/card?phone=0300-0000001", "text": "The stamp card a customer opens on their phone: stamps so far, visits left to a free item and their visit history.", "shot": "1-customer-card.png" },
+    { "name": "Customers", "path": "demo/#/customers", "text": "Every card with search, filters for free items ready, regulars, new and not seen lately, editing and a CSV download.", "shot": "5-customers.png" },
+    { "name": "Regulars report", "path": "demo/#/report", "text": "Visits, customers who came back, free items given, busy hours, top regulars and regulars who stopped coming, for 7, 30 or 90 days.", "shot": "6-report.png" },
+    { "name": "Settings", "path": "demo/#/settings", "text": "The cafe name, how many stamps earn a free item, the free item and its price, the currency and the waiting time between stamps.", "shot": "7-settings.png" }
+  ],
+  "tip": "Open the counter on your laptop and the customer card on your phone or in a second tab in the same browser, add a stamp at the counter and watch it land on the card.",
+  "features": [
+    { "title": "Stamp by phone number", "text": "Staff type the number on a large pad or search by name; the card opens as soon as the number matches." },
+    { "title": "Free item after N stamps", "text": "Choose how many stamps earn a free item; the card shows when it is ready and staff give it with one tap." },
+    { "title": "One stamp per visit", "text": "If a card was stamped a short time ago, staff see a warning before they add another one." },
+    { "title": "Join in seconds", "text": "A new number opens a short form at the counter with the first stamp already ticked." },
+    { "title": "Customer card on the phone", "text": "Customers open their card by phone number and see stamps, visits left, free items and visit history." },
+    { "title": "Undo mistakes", "text": "Every stamp and free item can be undone from the message that appears, or removed later from the card." },
+    { "title": "Customer list", "text": "Search, filter by free item ready, regulars, one visit away, new or not seen lately, edit details and download a CSV." },
+    { "title": "Regulars report", "text": "Visits per day or week, busy hours, how often people came, top regulars and regulars who stopped coming." },
+    { "title": "Spend notes", "text": "Staff can type the bill when they stamp, so the owner sees what regulars spend; it is optional." },
+    { "title": "Stamp sound", "text": "The counter plays a short sound for a stamp and a chime when a card is full, once sound is turned on." },
+    { "title": "Your own rules", "text": "Set the cafe name, stamps needed, the free item, its menu price, the currency and when someone counts as a regular." },
+    { "title": "Live sync", "text": "Screens open in the same browser update each other within a second, with no server." }
+  ],
+  "howItWorks": [
+    "Set how many stamps earn a free item and what the free item is.",
+    "A customer pays at the counter and says their phone number.",
+    "Staff type the number, the card opens, and they tap Add stamp; a new number joins in a few seconds.",
+    "The customer sees the new stamp on their phone and how many visits are left.",
+    "When the card is full, staff tap Give free item and the card starts again.",
+    "The owner checks the regulars report to see who comes often and who has stopped coming."
+  ],
+  "faq": [
+    { "q": "How does a digital stamp card work?", "a": "Instead of a paper card, the stamps are saved against the customer's phone number. Staff type the number at the counter and add a stamp for the visit, and the customer can open their card on their phone at any time." },
+    { "q": "Do customers need to install an app?", "a": "No. The customer card is a normal web page. In this demo the customer opens it by typing their phone number." },
+    { "q": "How do I stop staff from adding extra stamps?", "a": "The counter warns when the same card was stamped within a set number of hours, and every stamp is listed with its time on the card and in the report. In a real setup each staff member would also have their own account." },
+    { "q": "Can I change how many stamps earn a free item?", "a": "Yes. Set it in Settings, from 3 to 20. Cards keep the stamps they already have, and each free item uses up the number of stamps that was set when it was given." },
+    { "q": "Can I see who my regular customers are?", "a": "Yes. The regulars report lists the customers with the most visits in the last 7, 30 or 90 days, and the customers list has a Regulars filter. You choose how many visits in 30 days make someone a regular." },
+    { "q": "Can I message customers who stopped coming?", "a": "The report and the customers list show who has not visited for a set number of days, and you can download the list as a CSV. The demo does not send messages itself." }
+  ],
+  "customize": "`demo/data.js` (settings, sample customers and the card rules). Settings can also be changed on the Settings screen. The look is in `demo/styles.css`.",
+  "limits": "This is a demo with no server, so data lives in one browser and the counter tablet and a customer's phone do not share stamps with each other. A real setup needs a small server and database for that. There are no staff accounts, so anyone with the link can open the staff screens, and anyone who knows a phone number can open that card. It does not send SMS or WhatsApp messages, does not connect to a till or point of sale, and does not take payments. The spend figures are only the bill amounts staff choose to type in.",
+  "videoDate": "2026-12-30"
+}

@@ -1,0 +1,426 @@
+{
+  "shots": [
+    {
+      "file": "1-customer-card.png",
+      "caption": "Customers open their stamp card on their phone",
+      "device": "phone",
+      "path": "demo/#/card?phone=0300-0000001",
+      "steps": [
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "2-counter.png",
+      "caption": "Staff type the phone number and add a stamp for the visit",
+      "device": "desktop",
+      "path": "demo/#/counter",
+      "steps": [
+        {
+          "fill": [
+            "#phone-input",
+            "03000000002"
+          ]
+        },
+        {
+          "fill": [
+            "#bill-amount",
+            "650"
+          ]
+        },
+        {
+          "wait": 300
+        }
+      ]
+    },
+    {
+      "file": "3-reward.png",
+      "caption": "A full card shows the free item is ready",
+      "device": "phone",
+      "path": "demo/#/counter",
+      "steps": [
+        {
+          "fill": [
+            "#phone-input",
+            "03000000002"
+          ]
+        },
+        {
+          "click": "#add-stamp"
+        },
+        {
+          "goto": "demo/#/card?phone=0300-0000002"
+        },
+        {
+          "wait": 5800
+        }
+      ]
+    },
+    {
+      "file": "4-warning.png",
+      "caption": "Staff are warned before a second stamp on the same visit",
+      "device": "tablet",
+      "path": "demo/#/counter",
+      "steps": [
+        {
+          "fill": [
+            "#phone-input",
+            "03000000004"
+          ]
+        },
+        {
+          "click": "#add-stamp"
+        },
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "5-customers.png",
+      "caption": "Search and filter every card, then open a customer",
+      "device": "desktop",
+      "path": "demo/#/customers",
+      "steps": [
+        {
+          "fill": [
+            "#cust-search",
+            "ayesha"
+          ]
+        },
+        {
+          "click": "[data-open=\"c1\"]"
+        },
+        {
+          "fill": [
+            "#cust-search",
+            ""
+          ]
+        },
+        {
+          "eval": "document.activeElement.blur()"
+        },
+        {
+          "eval": "window.scrollTo(0, 0)"
+        },
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "6-report.png",
+      "caption": "The owner sees visits, busy hours and the top regulars",
+      "device": "desktop",
+      "path": "demo/#/report",
+      "steps": [
+        {
+          "wait": 400
+        }
+      ],
+      "fullPage": true
+    },
+    {
+      "file": "7-settings.png",
+      "caption": "Set the stamps needed, the free item and your own price",
+      "device": "desktop",
+      "path": "demo/#/settings",
+      "steps": [
+        {
+          "wait": 400
+        }
+      ]
+    },
+    {
+      "file": "8-join.png",
+      "caption": "A new customer joins at the counter in a few seconds",
+      "device": "tablet",
+      "path": "demo/#/counter",
+      "steps": [
+        {
+          "fill": [
+            "#phone-input",
+            "03000000099"
+          ]
+        },
+        {
+          "fill": [
+            "#join-name",
+            "Mariam Saeed"
+          ]
+        },
+        {
+          "wait": 300
+        }
+      ]
+    }
+  ],
+  "social": "2-counter.png",
+  "video": {
+    "title": "Cafe Loyalty Card",
+    "subtitle": "A stamp card kept against the phone number. Staff stamp, customers watch it fill, the owner sees the regulars.",
+    "scenes": [
+      {
+        "caption": "The stamp card, on the phone",
+        "device": "phone",
+        "path": "demo/#/card?phone=0300-0000002",
+        "steps": [
+          {
+            "wait": 2200
+          },
+          {
+            "scroll": 420,
+            "after": 1000
+          },
+          {
+            "scroll": -420,
+            "after": 500
+          }
+        ],
+        "hold": 400
+      },
+      {
+        "caption": "Staff stamp it at the counter",
+        "panes": [
+          {
+            "id": "counter",
+            "device": "tablet",
+            "path": "demo/#/counter",
+            "label": "Counter tablet"
+          },
+          {
+            "id": "card",
+            "device": "phone",
+            "path": "demo/#/card?phone=0300-0000002",
+            "label": "Customer phone"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"3\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"0\"]",
+            "after": 120
+          },
+          {
+            "frame": "counter",
+            "click": "[data-key=\"2\"]",
+            "after": 700
+          },
+          {
+            "frame": "counter",
+            "fill": [
+              "#bill-amount",
+              "650"
+            ],
+            "after": 600
+          },
+          {
+            "frame": "counter",
+            "click": "#add-stamp",
+            "after": 1200
+          },
+          {
+            "frame": "card",
+            "wait": 600
+          }
+        ],
+        "hold": 1000
+      },
+      {
+        "caption": "Give the free item in one tap",
+        "keep": true,
+        "steps": [
+          {
+            "frame": "counter",
+            "click": "#redeem",
+            "after": 1300
+          }
+        ],
+        "hold": 900
+      },
+      {
+        "caption": "One stamp per visit",
+        "keep": true,
+        "steps": [
+          {
+            "frame": "counter",
+            "click": "#add-stamp",
+            "after": 1500
+          },
+          {
+            "frame": "counter",
+            "click": "#cancel-warn",
+            "after": 600
+          }
+        ],
+        "hold": 400
+      },
+      {
+        "caption": "New customers join in seconds",
+        "device": "tablet",
+        "path": "demo/#/counter",
+        "steps": [
+          {
+            "wait": 300
+          },
+          {
+            "fill": [
+              "#phone-input",
+              "03000000099"
+            ],
+            "after": 700
+          },
+          {
+            "type": [
+              "#join-name",
+              "Mariam Saeed"
+            ],
+            "after": 500
+          },
+          {
+            "click": "#join-btn",
+            "after": 1300
+          }
+        ],
+        "hold": 800
+      },
+      {
+        "caption": "Every card, searched and filtered",
+        "device": "desktop",
+        "path": "demo/#/customers",
+        "steps": [
+          {
+            "wait": 400
+          },
+          {
+            "click": "[data-filter=\"ready\"]",
+            "after": 1200
+          },
+          {
+            "click": "[data-filter=\"all\"]",
+            "after": 500
+          },
+          {
+            "type": [
+              "#cust-search",
+              "ayesha"
+            ],
+            "after": 600
+          },
+          {
+            "click": "[data-open=\"c1\"]",
+            "after": 1200
+          }
+        ],
+        "hold": 700
+      },
+      {
+        "caption": "See your regulars and busy hours",
+        "device": "desktop",
+        "path": "demo/#/report",
+        "steps": [
+          {
+            "wait": 500
+          },
+          {
+            "hover": ".vbar >> nth=-2",
+            "after": 1000
+          },
+          {
+            "click": "[data-range=\"90\"]",
+            "after": 1000
+          },
+          {
+            "scroll": 520,
+            "after": 1200
+          }
+        ],
+        "hold": 700
+      },
+      {
+        "caption": "Change the rules, cards follow",
+        "panes": [
+          {
+            "id": "settings",
+            "device": "tablet",
+            "path": "demo/#/settings",
+            "label": "Settings"
+          },
+          {
+            "id": "card",
+            "device": "phone",
+            "path": "demo/#/card?phone=0300-0000001",
+            "label": "Customer phone"
+          }
+        ],
+        "steps": [
+          {
+            "frame": "settings",
+            "wait": 400
+          },
+          {
+            "frame": "settings",
+            "fill": [
+              "#set-stampsNeeded",
+              "10"
+            ],
+            "after": 700
+          },
+          {
+            "frame": "settings",
+            "click": "#save-settings",
+            "after": 1400
+          }
+        ],
+        "hold": 1100
+      }
+    ],
+    "posterAt": 8
+  }
+}
